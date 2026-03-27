@@ -1,0 +1,12 @@
+{
+  "editor.formatOnSave": true,
+
+  "python.analysis.typeCheckingMode": "basic",
+
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter"
+  },
+
+  "ruff.lint.enable": true,
+  "ruff.format.enable": false
+}
